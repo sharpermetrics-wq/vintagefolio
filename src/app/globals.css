@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+@layer base {
+  a, button {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+:root {
+  --paper: #F5F1E8;
+  --surface: #FFFDF8;
+  --sunken: #ECE6D9;
+  --ink: #1B1915;
+  --ink-2: #4A443B;
+  --ink-3: #665E52;
+  --line: #DED5C4;
+  --line-strong: #8F8473;
+  --forest: #1F3B2C;
+  --forest-2: #2B5040;
+  --forest-tint: #E2EAE3;
+  --brass: #B58A3F;
+  --brass-ink: #7A5719;
+  --brass-tint: #F3E9D3;
+  --brass-night: #E2BE7A;
+  --pos: #2B6741;
+  --pos-tint: #E1EEE4;
+  --warn: #8A5300;
+  --warn-tint: #F7EAD1;
+  --risk: #9A3A1E;
+  --risk-tint: #F5E0D6;
+  --crit: #8C1E2A;
+  --crit-tint: #F3D9DB;
+  --info: #2A5675;
+  --info-tint: #DFE8EF;
+  --night: #121411;
+  --night-2: #1D201C;
+  --night-3: #2A2E29;
+  --night-ink: #F2EFE7;
+  --night-ink-2: #B5B0A5;
+  --buy: #7FD39B;
+  --pass: #F0A08F;
+  --night-border: #757C72;
+  --night-amber: #2A2619;
+  --e1: 0 1px 0 rgb(27 25 21 / 0.04), 0 1px 3px rgb(27 25 21 / 0.06);
+  --e2: 0 2px 4px rgb(27 25 21 / 0.05), 0 8px 24px rgb(27 25 21 / 0.08);
+  --e3: 0 12px 48px rgb(27 25 21 / 0.18);
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-forest: var(--forest);
+  --color-forest-2: var(--forest-2);
+  --color-forest-tint: var(--forest-tint);
+  --color-brass: var(--brass);
+  --color-brass-ink: var(--brass-ink);
+  --color-brass-tint: var(--brass-tint);
+  --color-brass-night: var(--brass-night);
+  --color-pos: var(--pos);
+  --color-pos-tint: var(--pos-tint);
+  --color-warn: var(--warn);
+  --color-warn-tint: var(--warn-tint);
+  --color-risk: var(--risk);
+  --color-risk-tint: var(--risk-tint);
+  --color-crit: var(--crit);
+  --color-crit-tint: var(--crit-tint);
+  --color-info: var(--info);
+  --color-info-tint: var(--info-tint);
+  --font-display: var(--font-fraunces), "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: var(--font-instrument), -apple-system, "Segoe UI", system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  text-wrap: balance;
+  letter-spacing: -0.005em;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.hang-tag {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px 0 18px;
+  background-color: var(--brass-tint);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  border-radius: 0 4px 4px 0;
+  clip-path: polygon(7px 0, 100% 0, 100% 100%, 7px 100%, 0 50%);
+  white-space: nowrap;
+}
+
+.hang-tag::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 9999px;
+  background-color: var(--paper);
+  box-shadow: 0 0 0 1.5px var(--brass);
+}
+
+.hang-tag-lg {
+  height: 28px;
+  font-size: 14px;
+  padding-left: 22px;
+}
+
+.hang-tag-lg::before {
+  left: 8px;
+  width: 7px;
+  height: 7px;
+  margin-top: -3.5px;
+}
+
+.shadow-e1 {
+  box-shadow: var(--e1);
+}
+
+.shadow-e2 {
+  box-shadow: var(--e2);
+}
+
+.shadow-e3 {
+  box-shadow: var(--e3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+    animation: none !important;
+  }
+}
