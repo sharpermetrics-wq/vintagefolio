@@ -6,7 +6,7 @@ Open source, self-hostable, MIT licensed.
 
 ![Walkthrough](docs/media/walkthrough.gif)
 
-[Watch the 26-second demo video](docs/walkthrough.mp4)
+[Watch the short demo video](docs/walkthrough.mp4)
 
 ## Why it's different
 
