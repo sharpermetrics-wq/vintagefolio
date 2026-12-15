@@ -6,6 +6,8 @@ Open source, self-hostable, MIT licensed.
 
 ![Inventory](docs/screenshots/01-inventory.png)
 
+![Walkthrough](docs/media/walkthrough.gif)
+
 ## Why it's different
 
 - **Honest AI.** Research is grounded in real eBay sold comps, not invented numbers. Listings use a collector's voice instead of hype, and nothing is claimed that the photos and comps don't support.
@@ -15,11 +17,22 @@ Open source, self-hostable, MIT licensed.
 - **AI Cover Studio.** Swap a messy background for a clean one and get post-ready 4:5 photos.
 - **Real ledger.** Cost, sale, fees and profit per item on a cash basis, with per-workspace currency (CAD or USD).
 - **Multi-tenant by design.** Row-level security keeps every workspace isolated, with SQL tests that prove it.
-- **Posting is up to you.** VintageFolio produces copy-ready listings. It works well as the front end for a browser-automation agent that posts them for you.
+- **Posting is up to you.** VintageFolio produces copy-ready listings. See [docs/agent-posting.md](docs/agent-posting.md) for pairing it with a browser agent.
 
 | Research | Listings | Ledger |
 |---|---|---|
 | ![](docs/screenshots/03-research-comps.png) | ![](docs/screenshots/05-listings-drafts.png) | ![](docs/screenshots/06-ledger.png) |
+
+## How it compares
+
+Most resale tools are built around posting to many marketplaces. VintageFolio is built around deciding what to list, at what price, and what you actually made. A few things we have not seen together elsewhere:
+
+- Prices grounded in real sold comps, shown next to the item, instead of a guess.
+- Research depth you choose per item, so you only spend on the pieces worth it.
+- A cash-basis ledger in the same workspace as your inventory.
+- Open source and self-hostable, with your data in your own database.
+
+It is young and does not try to do everything. There is no built-in cross-posting; see [docs/agent-posting.md](docs/agent-posting.md) for one way to add it.
 
 ## Try it in 60 seconds (demo mode)
 
