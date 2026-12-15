@@ -37,7 +37,7 @@ It is young and does not try to do everything. There is no built-in cross-postin
 No Supabase, API keys or accounts needed. Demo mode loads a sample shop, "Maple & Pine Vintage", with realistic inventory.
 
 ```bash
-git clone https://github.com/missioncontrol29-alt/vintagefolio.git
+git clone https://github.com/sharpermetrics-wq/vintagefolio.git
 cd vintagefolio
 npm install
 DEMO_MODE=1 NEXT_PUBLIC_DEMO_MODE=1 npm run dev   # http://localhost:3000
