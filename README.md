@@ -4,8 +4,6 @@
 
 Open source, self-hostable, MIT licensed.
 
-![Inventory](docs/screenshots/01-inventory.png)
-
 ![Walkthrough](docs/media/walkthrough.gif)
 
 ## Why it's different
