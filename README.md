@@ -6,6 +6,8 @@ Open source, self-hostable, MIT licensed.
 
 ![Walkthrough](docs/media/walkthrough.gif)
 
+[Watch the 26-second demo video](docs/walkthrough.mp4)
+
 ## Why it's different
 
 - **Honest AI.** Research is grounded in real eBay sold comps, not invented numbers. Listings use a collector's voice instead of hype, and nothing is claimed that the photos and comps don't support.
