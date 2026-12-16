@@ -1,6 +1,6 @@
 # VintageFolio
 
-**The photo-first workspace for vintage resellers.** Snap your finds, get grounded research from real sold comps, and turn one set of photos into platform-ready listings for Facebook Marketplace, eBay and Etsy. A full cash-basis ledger tracks every dollar.
+**The photo-first workspace for vintage resellers.** Snap your finds, get price research grounded in live eBay listings and web-searched sold prices, and turn one set of photos into platform-ready listings for Facebook Marketplace, eBay and Etsy. A full cash-basis ledger tracks every dollar.
 
 Open source, self-hostable, MIT licensed.
 
@@ -10,7 +10,7 @@ Open source, self-hostable, MIT licensed.
 
 ## Why it's different
 
-- **Honest AI.** Research is grounded in real eBay sold comps, not invented numbers. Listings use a collector's voice instead of hype, and nothing is claimed that the photos and comps don't support.
+- **Honest AI.** Research is grounded in live eBay listings (Browse API) plus sold prices found by web search, not invented numbers. eBay does not offer sold data through an open API, so treat sold figures as a guide. Listings use a collector's voice instead of hype, and nothing is claimed that the photos and comps don't support.
 - **Photo-first.** Drop a pile of photos and they auto-group by capture time. One tap turns a group into an item.
 - **Three depths of research.** Fast, Lightning and Detailed, so you spend tokens only when an item is worth it.
 - **One set of photos, three listings.** Each channel gets its own title length, tags and tone (warm, collector or short): Marketplace (100 characters), eBay (80), Etsy (140 plus 13 tags).
@@ -27,7 +27,7 @@ Open source, self-hostable, MIT licensed.
 
 Most resale tools are built around posting to many marketplaces. VintageFolio is built around deciding what to list, at what price, and what you actually made. A few things we have not seen together elsewhere:
 
-- Prices grounded in real sold comps, shown next to the item, instead of a guess.
+- Prices grounded in live listings and web-searched sold prices, shown next to the item, instead of a guess.
 - Research depth you choose per item, so you only spend on the pieces worth it.
 - A cash-basis ledger in the same workspace as your inventory.
 - Open source and self-hostable, with your data in your own database.
@@ -54,7 +54,7 @@ In demo mode, AI results are canned samples. Nothing leaves your machine.
 - Node.js 20.9+
 - A Supabase project with Google OAuth and/or Email Magic Link enabled, and `<APP_URL>/auth/callback` as a redirect URL
 - A Gemini API key
-- Optional: eBay developer keys (sold comps), Cloudflare R2 (photo storage), DeepSeek key (fallback model)
+- Optional: eBay developer keys (live listing comps), Cloudflare R2 (photo storage), DeepSeek key (fallback model)
 
 ### Environment variables
 
